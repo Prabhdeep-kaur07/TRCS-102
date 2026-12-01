@@ -254,7 +254,7 @@ print(f"Division : {a/b}")
 print(f"Floor Division : {a//b}")
 print(f"Modulus : {a%b}")
 print(f"Exponent : {a**b}")
-
+```
 
 ### Program 2: Calculate Percentage
 
@@ -275,7 +275,7 @@ percentage = (total_marks / 500) * 100
 print("Total Marks :", total_marks)
 print("Percentage :", percentage)
 
-
+```
 ### Program 3: Find the Greatest of Three Numbers
 
 **Question:** Write a Python program to find the greatest among three numbers using conditional statements.
@@ -293,7 +293,7 @@ elif b > a and b > c:
     print("b is greater")
 else:
     print("c is greater")
-
+```
 
 ### Program 4: Variables and Memory Address
 
@@ -311,7 +311,7 @@ print(f"Value of x : {x}")
 print(f"Data Type of x : {type(x)}")
 print(f"Memory address of x (id): {id(x)}")
 
-
+```
 ## 💻 What I Practiced
 
 - Installed Python successfully.
