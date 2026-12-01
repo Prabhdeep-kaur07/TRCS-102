@@ -151,59 +151,7 @@ Advantages:
 ---
 ## Hands-on Practice
 
-## Program 1: Grouping Data using `groupby()`
-
-**Question:**
-
-Calculate the average Age and Fare of passengers based on their survival status.
-
-### Code
-
-```python
-import pandas as pd
-
-df = pd.read_csv("train.csv")
-
-col = ["Age", "Fare"]
-
-print(df.groupby("Survived")[col].mean())
-```
-
-```markdown
-![Program 1 Output](Images/Day-10/program1.png)
-```
-
----
-
-## Program 2: House Price Dataset Exploration
-
-**Question:**
-
-Load the house price dataset and explore selected rows, columns, and property prices.
-
-### Code
-
-```python
-import pandas as pd
-
-df = pd.read_csv("data.csv")
-
-print(df.loc[0:3, "date":"bathrooms"])
-
-print(df.iloc[0:4, 0:4])
-
-print(df[df["price"] > 2000000])
-
-print(df[(df["price"] >= 2000000) & (df["yr_built"] > 1970)])
-```
-
-```markdown
-![Program 2 Output](Images/Day-10/program2.png)
-```
-
----
-
-## Program 3: Data Cleaning and Analysis
+## Program 1: Data Cleaning and Analysis
 
 **Question:**
 
@@ -238,13 +186,13 @@ df = df[friendly_cols]
 print(df.describe())
 ```
 
-```markdown
-![Program 3 Output](Images/Day-10/program3.png)
-```
+
+![Program 3 Output](images/day10_program1.png)
+
 
 ---
 
-## Program 4: Line Plot
+## Program 2: Line Plot
 
 **Question:**
 
@@ -283,13 +231,13 @@ plt.legend()
 plt.show()
 ```
 
-```markdown
-![Program 4 Output](Images/Day-10/program4.png)
-```
+
+![Program 4 Output](images/day10_program2.png)
+
 
 ---
 
-## Program 5: Bar Plot
+## Program 3: Bar Plot
 
 **Question:**
 
@@ -322,13 +270,13 @@ plt.ylabel("Total Eaten Count")
 plt.show()
 ```
 
-```markdown
-![Program 5 Output](Images/Day-10/program5.png)
-```
+
+![Program 5 Output](images/day10_program3.png)
+
 
 ---
 
-## Program 6: Scatter Plot
+## Program 4: Scatter Plot
 
 **Question:**
 
@@ -365,9 +313,9 @@ plt.grid(True)
 plt.show()
 ```
 
-```markdown
-![Program 6 Output](Images/Day-10/program6.png)
-```
+
+![Program 6 Output](images/day10_program4.png)
+
 
 ---
 
