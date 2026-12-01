@@ -713,8 +713,15 @@ print(arr2d)
 print(type(arr2d))
 ```
 
+**Output:**
 
-![Creating Arrays](Images/Day-06/create-array.png)
+```text
+[[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+[[1 2 3]
+ [4 5 6]
+ [7 8 9]]
+<class 'numpy.ndarray'>
+```
 
 ---
 
@@ -738,8 +745,26 @@ print(np.linspace(1,5,10))
 print(np.eye(4))
 ```
 
+**Output:**
 
-![NumPy Functions](Images/Day-06/numpy-functions.png)
+```text
+[[0. 0. 0. 0. 0.]
+ [0. 0. 0. 0. 0.]
+ [0. 0. 0. 0. 0.]
+ [0. 0. 0. 0. 0.]
+ [0. 0. 0. 0. 0.]]
+[[1. 1. 1. 1. 1.]
+ [1. 1. 1. 1. 1.]
+ [1. 1. 1. 1. 1.]
+ [1. 1. 1. 1. 1.]]
+[0 2 4 6 8]
+[1.         1.44444444 1.88888889 2.33333333 2.77777778
+ 3.22222222 3.66666667 4.11111111 4.55555556 5.        ]
+[[1. 0. 0. 0.]
+ [0. 1. 0. 0.]
+ [0. 0. 1. 0.]
+ [0. 0. 0. 1.]]
+```
 
 ---
 
@@ -771,8 +796,17 @@ print("Data Type :", my_matrix.dtype)
 print("Item Size :", my_matrix.itemsize)
 ```
 
+**Output:**
 
-![Array Attributes](Images/Day-06/attributes.png)
+```text
+[[1 2 3]
+ [4 5 6]]
+Dimensions : 2
+Shape : (2, 3)
+Size : 6
+Data Type : int32
+Item Size : 4
+```
 
 ---
 
@@ -798,8 +832,16 @@ print(matrix[:,0:2])
 print(matrix[1:3,1:3])
 ```
 
+**Output:**
 
-![Indexing](Images/Day-06/indexing.png)
+```text
+2
+[[1 2]
+ [4 5]
+ [7 8]]
+[[5 6]
+ [8 9]]
+```
 
 ---
 
@@ -823,8 +865,13 @@ data[data < 8] = 8
 print(data)
 ```
 
+**Output:**
 
-![Boolean Indexing](Images/Day-06/boolean.png)
+```text
+[21 14]
+[5 8 3 7]
+[ 8 12  8 21  8 14  8]
+```
 
 ---
 
@@ -850,8 +897,14 @@ flattened = matrix_2d.flatten()
 print(flattened)
 ```
 
+**Output:**
 
-![Reshape](Images/Day-06/reshape.png)
+```text
+Original: [0 1 2 3 4 5]
+[[0 1 2]
+ [3 4 5]]
+[0 1 2 3 4 5]
+```
 
 ---
 
@@ -874,8 +927,11 @@ weights = np.array([
 print(np.dot(inputs,weights))
 ```
 
+**Output:**
 
-![Dot Product](Images/Day-06/dot-product.png)
+```text
+[ 1.2 -0.9 -1.9]
+```
 
 ---
 
@@ -897,8 +953,13 @@ print("Temperature in Fahrenheit:")
 print(fahrenheit)
 ```
 
+**Output:**
 
-![Temperature Conversion](Images/Day-06/temperature.png)
+```text
+Temperature in Fahrenheit:
+[ 32.    50.    77.    97.88 104.  ]
+```
+
 ## 💻 What I Practiced
 
 - Installed the NumPy library and imported it using the `numpy` package.
