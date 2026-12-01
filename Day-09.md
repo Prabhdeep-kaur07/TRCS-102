@@ -201,7 +201,7 @@ print(df.shape)
 print(df.info())
 ```
 
-![Program 1 Output](Image/day09_program1.png)
+![Program 1 Output](images/day09_program1.png)
 
 ---
 
