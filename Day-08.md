@@ -329,9 +329,18 @@ print(series1)
 print(type(series1))
 ```
 
-```markdown
-![Program 1 Output](Images/Day-08/program1.png)
+**Output:**
+
+```text
+<class 'numpy.ndarray'>
+0    10
+1    20
+2    30
+3    40
+Name: Age, dtype: int64
+<class 'pandas.core.series.Series'>
 ```
+
 
 ---
 
@@ -358,9 +367,14 @@ print(df)
 print(df.shape)
 ```
 
+**Output:**
 
-```markdown
-![Program 2 Output](Images/Day-08/program2.png)
+```text
+    Name Course  RollNo
+0   Sima    BCA       1
+1   Riya  B.Tech       2
+2   Ryan    BCA       3
+(3, 3)
 ```
 
 ---
@@ -381,9 +395,9 @@ df = pd.read_csv("data.csv")
 print(df)
 ```
 
-```markdown
-![Program 3 Output](Images/Day-08/program3.png)
-```
+**Output:**
+
+![Program 3 Output](images/program3.png)
 
 ---
 
