@@ -397,7 +397,7 @@ print(df)
 
 **Output:**
 
-![Program 3 Output](images/program3.png)
+![Program 3 Output](images/day08_program1.png)
 
 ---
 
@@ -429,9 +429,10 @@ print(df.dtypes)
 print(df.columns)
 ```
 
-```markdown
-![Program 4 Output](Images/Day-08/program4.png)
-```
+**Output:**
+
+![Program 4 Output](images/day08_program2.png)
+
 
 ---
 
@@ -458,10 +459,10 @@ col = ["Gender", "Purchased"]
 
 print(df.loc[4:5, col])
 ```
+**Output:**
 
-```markdown
-![Program 5 Output](Images/Day-08/program5.png)
-```
+![Program 5 Output](images/day08_program3.png)
+
 
 ---
 
@@ -485,9 +486,10 @@ row_record = df.loc[1:4, ["CustomerID", "Age"]]
 print(row_record)
 ```
 
-```markdown
-![Program 6 Output](Images/Day-08/program6.png)
-```
+**Output:**
+
+![Program 6 Output](images/day08_program4.png)
+
 
 ---
 
