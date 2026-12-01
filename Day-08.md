@@ -490,31 +490,6 @@ print(row_record)
 
 ![Program 6 Output](images/day08_program4.png)
 
-
----
-
-## Program 7: Boolean Indexing (Filtering)
-
-**Question:**
-
-Filter records from a DataFrame using Boolean indexing based on different conditions.
-
-### Code
-
-```python
-import pandas as pd
-
-df = pd.read_csv("data.csv")
-
-print(df[df["Income"] > 50000])
-
-print(df[df["Age"] > 40])
-```
-
-```markdown
-![Program 7 Output](Images/Day-08/program7.png)
-```
-
 ---
 
 ## 📝 Summary
