@@ -84,10 +84,6 @@ print(f"Training set: {x_train.shape[0]} houses")
 print(f"Test set: {x_test.shape[0]} houses")
 ```
 
-### 📷 Screenshot
-
-![Polynomial Regression Dataset](Images/Day-15/program1.png)
-
 ---
 
 ## 2. Degree 6 Polynomial Regression
@@ -127,10 +123,11 @@ print(
     f"Accuracy: R² Score: {accuracy_wild:.2%}"
 )
 ```
-
-### 📷 Screenshot
-
-![Polynomial Regression](Images/Day-15/program2.png)
+```text
+--- Wild Robot Performance Summary ---
+Average Miss (MAE): $193,581.71
+Accuracy : r2_score : 31.47%
+```
 
 ---
 
@@ -169,11 +166,11 @@ print(
     f"Accuracy: R² Score: {accuracy_ridge:.2%}"
 )
 ```
-
-### 📷 Screenshot
-
-![Ridge Regression](Images/Day-15/program3.png)
-
+```test
+--- Ridge Robot Performance Summary ---
+Average Miss (MAE): $179,774.23
+Accuracy : r2_score : 40.75%
+```
 ---
 
 ## 4. Lasso Regression
@@ -214,10 +211,11 @@ print(
     f"Accuracy: R² Score: {accuracy_lasso:.2%}"
 )
 ```
-
-### 📷 Screenshot
-
-![Lasso Regression](Images/Day-15/program4.png)
+```text
+--- Lasso Robot Performance Summary ---
+Average Miss (MAE): $178,785.42
+Accuracy : r2_score : 41.45%
+```
 
 ---
 
@@ -276,11 +274,15 @@ print(
     df[features].head()
 )
 ```
-
-### 📷 Screenshot
-
-![Titanic Preprocessing](Images/Day-15/program5.png)
-
+```text
+Preprocessing Complete
+	Age	Fare	SibSp	Parch	IsFemale
+0	22.0	7.2500	1	 0	    0
+1	38.0	71.2833	1	 0	    1
+2	26.0	7.9250	0	 0	    1
+3	35.0	53.1000	1	 0	    1
+4	35.0	8.0500	0	 0	    0
+```
 ---
 
 ## 6. Train-Test Split for Classification
@@ -307,10 +309,10 @@ print(
     f"Testing set size: {x_test.shape[0]} rows"
 )
 ```
-
-### 📷 Screenshot
-
-![Classification Train Test Split](Images/Day-15/program6.png)
+```text
+Training set size: 712 rows
+Testing set size: 179 rows
+```
 
 ---
 
@@ -348,10 +350,16 @@ print(
     "trained successfully!"
 )
 ```
-
-### 📷 Screenshot
-
-![Binary Logistic Regression](Images/Day-15/program7.png)
+```text
+Binary Classification Acurracy: 0.7821 (78.21%)
+--------------------------------------------------
+Binary Logistic Regression model trained successfully!
+[0 0 0 1 1 1 1 0 1 1 0 0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 1 0 1 0 0 0
+ 1 1 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 1 0 1 1 1 0 1 1 0 0 1 0 0 0 1 1 1 0 1
+ 0 0 1 1 1 1 0 1 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 1
+ 0 1 0 1 0 0 0 1 1 0 1 1 0 0 0 1 0 1 0 1 0 0 1 0 1 1 0 0 1 0 1 0 0 1 1 0 0
+ 1 0 0 0 0 1 0 0 0 1 1 1 0 0 0 1 0 0 0 1 0 0 0 1 0 1 0 0 0 1 1]
+```
 
 ---
 
@@ -419,7 +427,7 @@ plt.show()
 
 ### 📷 Screenshot
 
-![Confusion Matrix](Images/Day-15/program8.png)
+![Confusion Matrix](images/day15_program8.png)
 
 ---
 
