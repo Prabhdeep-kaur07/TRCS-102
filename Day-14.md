@@ -103,11 +103,6 @@ print("Successfully loaded")
 
 df
 ```
-
-### 📷 Screenshot
-
-![Loading Preprocessed Dataset](Images/Day-14/program1.png)
-
 ---
 
 ## 2. Separating Features and Target
@@ -130,10 +125,6 @@ x_train, x_test, y_train, y_test = train_test_split(
 print(f"Training set has: {x_train.shape[0]:,} rows")
 print(f"Test set has: {x_test.shape[0]:,} rows")
 ```
-
-### 📷 Screenshot
-
-![Train Test Split](Images/Day-14/program2.png)
 
 ---
 
@@ -160,11 +151,9 @@ print(
     "Simple Linear Regression model has been trained successfully"
 )
 ```
-
-### 📷 Screenshot
-
-![Simple Linear Regression Training](Images/Day-14/program3.png)
-
+```text
+Simple Linear Regression model has been trained succesfully
+```
 ---
 
 ## 4. Making Predictions with Simple Linear Regression
@@ -174,11 +163,10 @@ y_pred_simple = model.predict(x_test_simple)
 
 print(y_pred_simple)
 ```
-
-### 📷 Screenshot
-
-![Simple Linear Regression Predictions](Images/Day-14/program4.png)
-
+```text
+array([513754.06569843, 686863.30569022, 868315.15965752, ...,
+       589671.85287555, 551295.82858822, 618036.74039228], shape=(4323,))
+```
 ---
 
 ## 5. Actual vs Predicted Prices
@@ -216,7 +204,7 @@ plt.show()
 
 ### 📷 Screenshot
 
-![Actual vs Predicted Prices](Images/Day-14/program5.png)
+![Actual vs Predicted Prices](images/day14_program5.png)
 
 ---
 
@@ -239,11 +227,13 @@ y_pred_multiple = multiple_model.predict(x_test)
 print("Multiple Linear Regression model has been trained")
 print("Predictions made successfully")
 ```
-
-### 📷 Screenshot
-
-![Multiple Linear Regression](Images/Day-14/program6.png)
-
+```text
+[513754.06569843 686863.30569022 868315.15965752 ... 589671.85287555
+ 551295.82858822 618036.74039228]
+[524128.18921278 691477.18843096 864395.59042167 ... 571036.9181263
+ 534453.70576409 600718.9874884 ]
+Multiple Linear Regression model has been trained and predictions made successfully
+```
 ---
 
 ## 7. Predicting the Price of a Custom House
@@ -273,10 +263,9 @@ print(
     f"${predicted_price:,.2f}"
 )
 ```
-
-### 📷 Screenshot
-
-![Custom House Prediction](Images/Day-14/program7.png)
+```text
+Predicted price for our custom house: $753,229.34
+```
 
 ---
 
@@ -323,11 +312,11 @@ print(
     f"R² Score = {r2_multiple:.4f}"
 )
 ```
-
-### 📷 Screenshot
-
-![Model Performance Comparison](Images/Day-14/program8.png)
-
+```text
+=== Model Performance Comparison ===
+Simple Model (Size only) : MAE= $141,707.41 | R^2 score= 0.4988
+Multiple Model (All Clues): MAE = $136,392.66 |R^2 Score= 0.5325
+```
 ---
 
 ## 9. Polynomial Regression
@@ -370,11 +359,9 @@ print(
     "Polynomial Regression model trained successfully!"
 )
 ```
-
-### 📷 Screenshot
-
-![Polynomial Regression](Images/Day-14/program9.png)
-
+```text
+Polynomial Regression model trained successfully!
+```
 ---
 
 ## 10. Evaluating Polynomial Regression
@@ -422,10 +409,12 @@ print(
 )
 ```
 
-### 📷 Screenshot
-
-![Polynomial Regression Performance](Images/Day-14/program10.png)
-
+```text
+---Robot Performance Summary ---
+Average miss (MAE): $174,951.08
+Accuracy Score (R^2): 0.43
+Accuracy1 Score (R^2): 0.71
+```
 ---
 
 ## Summary
