@@ -735,9 +735,6 @@ print(13 >> 3)
 print(~13)
 ```
 
-
-![Bitwise Operators](Images/Day-02/bitwise-operators.png)
-
 ---
 
 ### Program 2: Membership Operators
@@ -751,9 +748,6 @@ print("Apple" in fruits)
 print("Apple" not in fruits)
 print("apple" in fruits)
 ```
-
-
-![Membership Operators](Images/Day-02/membership-operators.png)
 
 ---
 
@@ -772,9 +766,6 @@ print(list_x is list_y)
 print(list_x is not list_y)
 print(list_x == list_y)
 ```
-
-
-![Identity Operators](Images/Day-02/identity-operators.png)
 
 ---
 
@@ -796,9 +787,6 @@ else:
     print("Not divisible by 5 or 3")
 ```
 
-
-![Conditional Statements](Images/Day-02/conditional-statements.png)
-
 ---
 
 ### Program 5: Print Even Numbers
@@ -810,9 +798,6 @@ for i in range(0, 11, 2):
     print(i)
 ```
 
-
-![Even Numbers](Images/Day-02/even-numbers.png)
-
 ---
 
 ### Program 6: Multiplication Table of 5
@@ -823,9 +808,6 @@ for i in range(0, 11, 2):
 for i in range(0, 11):
     print(f"5 x {i} = {5 * i}")
 ```
-
-
-![Table of 5](Images/Day-02/table-of-5.png)
 
 ---
 
@@ -840,9 +822,6 @@ for i in language:
     print(f"{i} has {len(i)} characters")
 ```
 
-
-![Length of Strings](Images/Day-02/string-length.png)
-
 ---
 
 ### Program 8: Reverse Counting
@@ -853,9 +832,6 @@ for i in language:
 for i in range(10, 0, -2):
     print(i)
 ```
-
-
-![Reverse Counting](Images/Day-02/reverse-counting.png)
 
 ---
 
@@ -872,9 +848,6 @@ for i in password:
     else:
         print("Weak password")
 ```
-
-
-![Password Strength](Images/Day-02/password-strength.png)
 
 ---
 
@@ -898,9 +871,6 @@ while count >= 0:
     print(current_val)
 ```
 
-
-![While Loop](Images/Day-02/while-loop.png)
-
 ---
 
 ### Program 11: Search Using `for...else`
@@ -918,9 +888,6 @@ for i in password:
 else:
     print("Password not found")
 ```
-
-
-![For Else](Images/Day-02/for-else.png)
 
 ---
 
@@ -940,9 +907,6 @@ elif a >= 20 and a <= 59:
 else:
     print("Senior")
 ```
-
-
-![Age Classifier](Images/Day-02/age-classifier.png)
 
 ---
 
