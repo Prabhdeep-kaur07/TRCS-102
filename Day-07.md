@@ -52,8 +52,17 @@ print("\nStandard Normal Distribution:")
 print(normal_arr)
 ```
 
-```markdown
-![Program 1 Output](Images/Day-07/program1.png)
+**Output:**
+
+```text
+Uniform Array:
+[[0.37454012 0.95071431 0.73199394]
+ [0.59865848 0.15601864 0.15599452]]
+
+Standard Normal Distribution:
+[[ 1.57921282  0.76743473]
+ [-0.46947439  0.54256004]
+ [-0.46341769 -0.46572975]]
 ```
 
 ---
@@ -82,9 +91,10 @@ def count_frequencies(label_list):
 print(count_frequencies(labels))
 ```
 
+**Output:**
 
-```markdown
-![Program 2 Output](Images/Day-07/program2.png)
+```text
+{'tumor': 3, 'healthy': 2, 'cyst': 1}
 ```
 
 ---
@@ -123,8 +133,10 @@ result = get_primes_in_range(10, 50)
 print(result)
 ```
 
-```markdown
-![Program 3 Output](Images/Day-07/program3.png)
+**Output:**
+
+```text
+[11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
 ```
 
 ---
@@ -149,10 +161,12 @@ result = recursive_power(3, 4)
 print("Result:", result)
 ```
 
+**Output:**
 
-```markdown
-![Program 4 Output](Images/Day-07/program4.png)
+```text
+Result: 81
 ```
+
 
 ---
 
@@ -181,9 +195,12 @@ print("Sum:", result)
 ```
 ---
 
-```markdown
-![Program 5 Output](Images/Day-07/program5.png)
+**Output:**
+
+```text
+Sum: 15
 ```
+
 ## Program 6: Calculate Precision and Recall
 
 **Question:**
@@ -222,9 +239,14 @@ predicted = [1, 0, 0, 1, 0, 1, 1, 0, 1, 0]
 calculate_precision_recall(actual, predicted)
 ```
 
+**Output:**
 
-```markdown
-![Program 6 Output](Images/Day-07/program6.png)
+```text
+True Positives = 4
+False Positives = 1
+False Negatives = 2
+Precision = 0.8
+Recall = 0.6666666666666666
 ```
 
 ---
@@ -256,10 +278,12 @@ doc2 = "Machine learning in Python is awesome"
 print("Jaccard Similarity:", jaccard_similarity(doc1, doc2))
 ```
 
+**Output:**
 
-```markdown
-![Program 7 Output](Images/Day-07/program7.png)
+```text
+Jaccard Similarity: 0.5
 ```
+
 
 ---
 
@@ -286,9 +310,12 @@ print(validate_image_shape((128, 256, 3)))
 print(validate_image_shape((512, 512, 4)))
 ```
 
+**Output:**
 
-```markdown
-![Program 8 Output](Images/Day-07/program8.png)
+```text
+True
+False
+False
 ```
 
 ---
@@ -324,9 +351,16 @@ else:
     print("All sensor readings are normal.")
 ```
 
-```markdown
-![Program 9 Output](Images/Day-07/program9.png)
+**Output:**
+
+```text
+Checking readings_1:
+All sensor readings are normal.
+
+Checking readings_2:
+Anomaly found at index 2: -1.2
 ```
+
 
 ---
 
@@ -355,9 +389,13 @@ print(is_palindrome("A man a plan a canal Panama"))
 print(is_palindrome("Machine Learning"))
 ```
 
-```markdown
-![Program 10 Output](Images/Day-07/program10.png)
+**Output:**
+
+```text
+True
+False
 ```
+
 
 ---
 
