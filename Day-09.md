@@ -179,114 +179,7 @@ Working with the Titanic dataset helped me understand how the concepts learned i
 ---
 ## 👩‍💻 Hands-on Practice
 
-## Program 1: Calculating Mean and Median
-
-**Question:**
-
-Calculate the mean and median of the **Age** column in a DataFrame.
-
-### Code
-
-```python
-import pandas as pd
-
-df = pd.read_csv("data.csv")
-
-mean = df["Age"].mean()
-print("Mean Age:", mean)
-
-median = df["Age"].median()
-print("Median Age:", median)
-```
-
-
-```markdown
-![Program 1 Output](Images/Day-09/program1.png)
-```
-
----
-
-## Program 2: Filling Missing Values using `fillna()`
-
-**Question:**
-
-Replace missing values in the **Income** column with its mean.
-
-### Code
-
-```python
-import pandas as pd
-
-df = pd.read_csv("data.csv")
-
-mean_income = df["Income"].mean()
-
-df["Income"] = df["Income"].fillna(mean_income)
-
-print(df.isnull().sum())
-```
-
-
-```markdown
-![Program 2 Output](Images/Day-09/program2.png)
-```
-
----
-
-## Program 3: Removing Missing Values using `dropna()`
-
-**Question:**
-
-Remove rows where the **Gender** column contains missing values.
-
-### Code
-
-```python
-import pandas as pd
-
-df = pd.read_csv("data.csv")
-
-df = df.dropna(subset=["Gender"])
-
-print(df)
-
-print(df.isnull().sum())
-```
-
-
-```markdown
-![Program 3 Output](Images/Day-09/program3.png)
-```
-
----
-
-## Program 4: Grouping Data using `groupby()`
-
-**Question:**
-
-Group the dataset by **Gender** and calculate the average Age and Income.
-
-### Code
-
-```python
-import pandas as pd
-
-df = pd.read_csv("data.csv")
-
-print(df.groupby("Gender")["Age"].mean())
-
-cols = ["Age", "Income"]
-
-print(df.groupby("Gender")[cols].mean())
-```
-
-```markdown
-![Program 4 Output](Images/Day-09/program4.png)
-```
-
----
-
-## Program 5: Loading and Inspecting the Titanic Dataset
+## Program 1: Loading and Inspecting the Titanic Dataset
 
 **Question:**
 
@@ -308,14 +201,11 @@ print(df.shape)
 print(df.info())
 ```
 
-
-```markdown
-![Program 5 Output](Images/Day-09/program5.png)
-```
+![Program 1 Output](Image/day09_program1.png)
 
 ---
 
-## Program 6: Selecting Data using `loc` and `iloc`
+## Program 2: Selecting Data using `loc` and `iloc`
 
 **Question:**
 
@@ -333,14 +223,12 @@ print(df.loc[0:4, ["Name", "Sex", "Age"]])
 print(df.iloc[10:15, 0:5])
 ```
 
+![Program 2 Output](images/day09_program2.png)
 
-```markdown
-![Program 6 Output](Images/Day-09/program6.png)
-```
 
 ---
 
-## Program 7: Filtering Records from the Titanic Dataset
+## Program 3: Filtering Records from the Titanic Dataset
 
 **Question:**
 
@@ -367,13 +255,12 @@ print("Passengers with Fare > 100:", len(fare))
 ```
 
 
-```markdown
-![Program 7 Output](Images/Day-09/program7.png)
-```
+![Program 3 Output](images/day09_program3.png)
+
 
 ---
 
-## Program 8: Cleaning Missing Values in the Titanic Dataset
+## Program 4: Cleaning Missing Values in the Titanic Dataset
 
 **Question:**
 
@@ -399,10 +286,8 @@ df = df.dropna(subset=["Embarked"])
 print(df.isnull().sum())
 ```
 
+![Program 4 Output](images/day09_program4.png)
 
-```markdown
-![Program 8 Output](Images/Day-09/program8.png)
-```
 
 ---
 
