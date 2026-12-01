@@ -769,8 +769,11 @@ for i in numbers:
 print(result)
 ```
 
+**Output:**
 
-![Pair Sum](Images/Day-05/pair-sum.png)
+```text
+[(10, 1), (8, 3), (8, 3), (8, 3)]
+```
 
 ---
 
@@ -792,8 +795,13 @@ print(l)
 print(l*b*h)
 ```
 
+**Output:**
 
-![Tuple Unpacking](Images/Day-05/tuple-unpacking.png)
+```text
+<class 'tuple'>
+10
+6000
+```
 
 ---
 
@@ -815,7 +823,13 @@ print(expenses)
 print(sum(expenses))
 ```
 
-![Wildcard Tuple](Images/Day-05/wildcard-tuple.png)
+**Output:**
+
+```text
+10
+[80, 90, 30, 10]
+210
+```
 
 ---
 
@@ -849,7 +863,14 @@ print(len(x_val))
 print(len(x_test))
 ```
 
-![Nested Tuple](Images/Day-05/nested-tuple.png)
+**Output:**
+
+```text
+(([1.2, 3.4, 5.6], [0, 1, 0]), ([2.1, 3.4], [1, 5]), ([2, 1], [3, 4]))
+3
+2
+2
+```
 
 ---
 
@@ -873,8 +894,11 @@ tuple1 = tuple(list1)
 print(tuple1)
 ```
 
+**Output:**
 
-![Tuple Conversion](Images/Day-05/tuple-list.png)
+```text
+(10, 100, 20, 30, 40, 50, 60, 1000)
+```
 
 ---
 
@@ -914,8 +938,19 @@ student["School"] = "GNDEC"
 print(student)
 ```
 
+**Output:**
 
-![Dictionary Operations](Images/Day-05/dictionary.png)
+```text
+{'Name': 'Simran', 'Course': 'B.Tech', 'RollNo.': 101}
+dict_keys(['Name', 'Course', 'RollNo.'])
+dict_items([('Name', 'Simran'), ('Course', 'B.Tech'), ('RollNo.', 101)])
+dict_values(['Simran', 'B.Tech', 101])
+-Name : Simran
+-Course : B.Tech
+-RollNo. : 101
+dict_items([('Name', 'Simran'), ('Course', 'B.Tech'), ('RollNo.', 103)])
+{'Name': 'Simran', 'Course': 'B.Tech', 'RollNo.': 103, 'School': 'GNDEC'}
+```
 
 ---
 
@@ -936,8 +971,11 @@ for i in data:
 print(count)
 ```
 
+**Output:**
 
-![Frequency Count](Images/Day-05/frequency.png)
+```text
+{100: 1, 300: 2, 200: 1, 400: 1}
+```
 
 ---
 
@@ -975,8 +1013,17 @@ print("Difference:",
       val_classes - train_classes)
 ```
 
+**Output:**
 
-![Set Operations](Images/Day-05/set-operations.png)
+```text
+Union: {'cat', 'dog', 'bird', 'horse', 'sheep'}
+Union: {'cat', 'dog', 'bird', 'horse', 'sheep'}
+Intersection: {'dog'}
+Intersection: {'dog'}
+Symmetric Difference: {'cat', 'bird', 'horse', 'sheep'}
+Difference: {'cat', 'bird'}
+Difference: {'horse', 'sheep'}
+```
 
 ---
 
@@ -1022,8 +1069,14 @@ print(set_train)
 print("Union:", set_train | set_test)
 ```
 
+**Output:**
 
-![Unseen Classes](Images/Day-05/unseen-classes.png)
+```text
+Classes in Test but not in Train: {'fibroid'}
+{'tumor', 'healthy', 'fibroid'}
+{'tumor', 'healthy', 'cysts'}
+Union: {'tumor', 'healthy', 'fibroid', 'cysts'}
+```
 
 ---
 
@@ -1055,8 +1108,12 @@ print(cold)
 print(hot)
 ```
 
+**Output:**
 
-![Temperature List](Images/Day-05/temperature.png)
+```text
+[18, 15, 17]
+[28, 32, 30, 22]
+```
 
 ---
 
@@ -1077,8 +1134,11 @@ f"Student {name} (ID {student_id}) is {age} years old and is enrolled in {course
 )
 ```
 
+**Output:**
 
-![Student Record](Images/Day-05/student-record.png)
+```text
+Student Ananya (ID S105) is 20 years old and is enrolled in AI/ML
+```
 
 ---
 
@@ -1119,8 +1179,12 @@ for k in inventory:
 print(inventory)
 ```
 
+**Output:**
 
-![Dictionary Inventory](Images/Day-05/inventory.png)
+```text
+{'Python Guide': 12, 'Maths for ML': 2, 'AI Basics': 8, 'Data Science Handbook': 10}
+{'Python Guide': 22, 'Maths for ML': 12, 'AI Basics': 18, 'Data Science Handbook': 20}
+```
 
 ---
 
