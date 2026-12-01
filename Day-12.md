@@ -76,7 +76,7 @@ plt.show()
 ```
 
 
-![Titanic Survival and Gender Count](Images/Day-12/program1.png)
+![Titanic Survival and Gender Count](images/day12_program1.png)
 
 ---
 
@@ -98,7 +98,7 @@ plt.show()
 ```
 
 
-![Titanic Fare Box Plot](Images/Day-12/program2.png)
+![Titanic Fare Box Plot](images/day12_program2.png)
 
 ---
 
@@ -124,44 +124,10 @@ plt.show()
 
 
 
-![Titanic Age vs Fare](Images/Day-12/program3.png)
+![Titanic Age vs Fare](images/day12_program3.png)
 
 ---
 
-## 4. Titanic Correlation Matrix
-
-```python
-columns = [
-    "Survived",
-    "Pclass",
-    "Age",
-    "Fare"
-]
-
-corr = df[columns].corr()
-
-print("Correlation Matrix:")
-print(corr)
-
-plt.figure(figsize=(8,5))
-
-sns.heatmap(
-    data=corr,
-    annot=True,
-    vmax=1,
-    vmin=-1,
-    cmap="coolwarm"
-)
-
-plt.title("Titanic Features Correlation Heatmap")
-
-plt.show()
-```
-
-
-![Titanic Correlation Heatmap](Images/Day-12/program4.png)
-
----
 
 # 🏠 House Price Dataset — EDA
 
@@ -187,9 +153,6 @@ df = df[friendly_cols]
 
 print(df.head())
 ```
-
-
-![House Price Dataset](Images/Day-12/program5.png)
 
 ---
 
@@ -232,7 +195,7 @@ plt.show()
 The distribution is **right-skewed**, meaning that most houses have lower or moderate prices while a smaller number of houses have very high prices.
 
 
-![House Price Distribution](Images/Day-12/program6.png)
+![House Price Distribution](images/day12_program6.png)
 
 ---
 
@@ -289,9 +252,6 @@ print("Houses with more than 10 bedrooms:")
 print(giant_outlier)
 ```
 
-
-![Bedroom Count and Outliers](Images/Day-12/program7.png)
-
 ---
 
 ## 8. House Size vs Price
@@ -332,8 +292,6 @@ plt.show()
 
 This plot helps analyze the relationship between the **living area of a house and its price**.
 
-
-![House Size vs Price](Images/Day-12/program8.png)
 
 ---
 
@@ -379,9 +337,6 @@ plt.ticklabel_format(
 plt.show()
 ```
 
-
-![Waterfront View vs Price](Images/Day-12/program9.png)
-
 ---
 
 ## 10. House Condition vs Price
@@ -421,9 +376,6 @@ plt.ticklabel_format(
 plt.show()
 ```
 
-
-![House Condition vs Price](Images/Day-12/program10.png)
-
 ---
 
 ## 11. House Price Correlation Heatmap
@@ -454,25 +406,9 @@ plt.show()
 ```
 
 
-![House Price Correlation Heatmap](Images/Day-12/program11.png)
+![House Price Correlation Heatmap](images/day12_program11.png)
 
 ---
-
-## 12. Exporting the Filtered Dataset
-
-```python
-df.to_csv(
-    "kc_house_filtered.csv",
-    index=False
-)
-
-print("Filtered dataset saved successfully.")
-
-print(df.columns)
-```
-
-
-![Filtered Dataset](Images/Day-12/program12.png)
 
 ---
 
