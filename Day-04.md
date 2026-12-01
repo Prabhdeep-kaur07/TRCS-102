@@ -567,8 +567,13 @@ intro("Aman", 20, 'BCA')
 intro(name='Neha', course='BCA', age=21)
 ```
 
+**Output:**
 
-![Types of Arguments](Images/Day-04/types-of-arguments.png)
+```text
+Aman is 19 years old and is pursuing B.Tech
+Aman is 20 years old and is pursuing BCA
+Neha is 21 years old and is pursuing BCA
+```
 
 ---
 
@@ -586,8 +591,12 @@ def calculate_total_expenses(*expenses):
 print(calculate_total_expenses(12.5, 20, 18.6, 23.879, 40))
 ```
 
+**Output:**
 
-![Args Example](Images/Day-04/args.png)
+```text
+Expenses received: (12.5, 20, 18.6, 23.879, 40) (Type: <class 'tuple'>)
+114.979
+```
 
 ---
 
@@ -611,8 +620,14 @@ print_model_parameter(
 )
 ```
 
+**Output:**
 
-![Kwargs Example](Images/Day-04/kwargs.png)
+```text
+Hyperparameters received: {'learning_rate': 0.001, 'batch_size': 64, 'dropout': 0.3} (Type: <class 'dict'>)
+- learning_rate: 0.001
+- batch_size: 64
+- dropout: 0.3
+```
 
 ---
 
@@ -644,8 +659,14 @@ change()
 print("Original:", b)
 ```
 
+**Output:**
 
-![Global Variables](Images/Day-04/global-local.png)
+```text
+Aman's score is 95
+Inside function : 95
+After changing the value of b: 10
+Original: 10
+```
 
 ---
 
@@ -666,8 +687,11 @@ def calculate_factorial(n):
 print(calculate_factorial(5))
 ```
 
+**Output:**
 
-![Factorial](Images/Day-04/factorial.png)
+```text
+120
+```
 
 ---
 
@@ -692,8 +716,11 @@ def fib(n):
 print(fib(7))
 ```
 
+**Output:**
 
-![Fibonacci](Images/Day-04/fibonacci.png)
+```text
+13
+```
 
 ---
 
@@ -733,8 +760,16 @@ list1.sort()
 print(list1)
 ```
 
+**Output:**
 
-![List Operations](Images/Day-04/list-operations.png)
+```text
+<class 'list'>
+[10, 20, 90]
+[10, 20, 90, 30, 50]
+After inserting: [50, 10, 20, 90, 30, 50]
+[10, 20, 90, 30, 50]
+[10, 20, 30, 45, 74]
+```
 
 ---
 
@@ -753,8 +788,11 @@ for i in range(len(salary)):
 print(salary)
 ```
 
+**Output:**
 
-![Salary Update](Images/Day-04/salary-update.png)
+```text
+[300.0, 600.0, 900.0, 1200.0]
+```
 
 ---
 
@@ -774,7 +812,11 @@ for value in predictions[:]:
 print(predictions)
 ```
 
-![Remove Sentinel Values](Images/Day-04/remove-sentinel.png)
+**Output:**
+
+```text
+[0.15, 0.82, 1.45, 0.67, 2.1]
+```
 
 ---
 
@@ -794,7 +836,15 @@ for i in range(len(numbers)):
             print(numbers[i], numbers[j])
 ```
 
-![Pair Sum](Images/Day-04/pair-sum.png)
+**Output:**
+
+```text
+1 10
+1 10
+8 3
+8 3
+8 3
+```
 
 ---
 
