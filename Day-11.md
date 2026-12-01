@@ -333,9 +333,9 @@ plt.show()
 ```
 
 
-```markdown
-![Program 1 Output](Images/Day-11/program1.png)
-```
+
+![Program 1 Output](images/day11_program1.png)
+
 
 ---
 
@@ -378,9 +378,9 @@ plt.show()
 ```
 
 
-```markdown
-![Program 2 Output](Images/Day-11/program2.png)
-```
+
+![Program 2 Output](images/day11_program2.png)
+
 
 ---
 
@@ -428,9 +428,9 @@ plt.show()
 ```
 
 
-```markdown
-![Program 3 Output](Images/Day-11/program3.png)
-```
+
+![Program 3 Output](images/day11_program3.png)
+
 
 ---
 
@@ -471,9 +471,9 @@ plt.ylabel("Count", fontsize=12, color="blue")
 plt.show()
 ```
 
-```markdown
-![Program 4 Output](Images/Day-11/program4.png)
-```
+
+![Program 4 Output](images/day11_program4.png)
+
 
 ---
 
